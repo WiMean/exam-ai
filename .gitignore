@@ -1,0 +1,12 @@
+*.apk
+*.aab
+*.onnx
+*.bin
+*.ptl
+*.jks
+*.keystore
+local.properties
+build/
+.gradle/
+*.wav
+records/
